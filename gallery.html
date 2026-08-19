@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery | TinyTail Puppies</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gallery-section {
+      padding: 60px 20px;
+      background: linear-gradient(to bottom, #fffaf7, #fef1e9);
+      text-align: center;
+    }
+    .gallery-section h1 {
+      font-size: 2.5rem;
+      color: #5b4b2e;
+      margin-bottom: 15px;
+    }
+    .gallery-section p {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      color: #555;
+      line-height: 1.7;
+      font-size: 1.1rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<script src="script.js"></script>
+
+<body>
+  <header>
+    <nav class="navbar">
+    <div class="logo">
+  <a href="index.html"><img src="assets/logo.png" alt="TinyTail Puppies Logo" class="logo">
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="breeds.html">Breeds</a>
+  <a href="about.html">About</a>
+  <a href="available.html">Available Puppies</a>
+  <a href="adoption.html">Adoption Info</a>
+  <a href="contact.html">Contact</a>
+  <a href="gallery.html">gallery</a>
+  </ul>
+    <div class="menu-toggle">&#9776;</div>
+</nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" style="background:url('assets/gallery-bg.jpg') center/cover no-repeat;">
+    <h1>Our Puppy Gallery</h1>
+    <p>Meet our adorable family of TinyTail puppies and see why families across the U.S. trust us for healthy, happy, and AKC-registered companions.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section">
+    <h1>Beautiful, Happy, and Fully Registered Puppies</h1>
+    <p>
+      At <strong>TinyTail Puppies</strong>, every puppy is raised with love, care, and attention. We specialize in 
+      <em>Teacup Poodles, Chihuahuas, Pomeranians, Toy Poodles, Maltipoos, Malteses, Shih Tzus, Yorkies, and Yorkipoos</em>.  
+      Each of our adorable babies comes from well-cared-for parents and is socialized from day one to be family-ready.
+    </p>
+    <p>
+      We are proud to say that all our puppies are <strong>AKC registered</strong>, and every adoption includes 
+      complete paperwork, health records, vaccination proof, and a full starter kit to make your new family member’s transition smooth.  
+      Our reputation is built on quality, transparency, and our deep love for dogs — because our puppies deserve nothing less.
+    </p>
+    <p>
+      Take a look below at some of our happy puppies and families.  
+      Each photo captures the joy, personality, and cuteness that make TinyTail Puppies so special.  
+      When you adopt from us, you’re not just getting a pet — you’re welcoming a lifetime of love, laughter, and companionship.
+    </p>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="assets/gallery/puppy1.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy2.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy3.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy4.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy5.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy6.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy7.jpg" alt="TinyTail Puppy"></div>
+      <div class="gallery-item"><img src="assets/gallery/puppy8.jpg" alt="TinyTail Puppy"></div>
+    </div>
+    <!-- Video Section -->
+<div class="video-section" style="margin-top:60px;">
+  <h1 style="color:#5b4b2e; margin-bottom:15px;">Watch Our Puppies in Action 🎬</h1>
+  <p style="color:#555; max-width:800px; margin:0 auto 30px;">
+    Our puppies love to play, explore, and show off their charming personalities.  
+    Here are some fun clips of our tiny tails wagging and spreading joy!  
+    You can also visit our <a href="https://www.tiktok.com/@tinytailpuppies" target="_blank" style="color:#e0964a; font-weight:bold;">TikTok page</a> for daily puppy videos.
+  </p>
+
+  <div class="video-grid" style="
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+      max-width:1000px;
+      margin:0 auto;
+  ">
+    <video controls poster="assets/gallery/video1-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video1.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video2-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video2.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video3-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video3.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video4-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video4.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video5-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video5.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video6-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video6.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video7-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video7.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video8-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video8.mp4" type="video/mp4">
+    </video>
+    <video controls poster="assets/gallery/video9-thumbnail.jpg" style="width:100%; border-radius:12px;">
+      <source src="assets/gallery/puppy-video9.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+ </section>
+
+
+ 
+ <footer>
+  <p>© 2025 TinyTail Puppies — tinytailpuppies@gmail.com | 
+    <a href="https://www.tiktok.com/@tinytailpuppies" target="_blank">@tinytailpuppies</a>
+  </p>
+</footer>
