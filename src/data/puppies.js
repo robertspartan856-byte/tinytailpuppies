@@ -1,0 +1,32 @@
+export const puppies = [
+  {
+    id: "bella",
+    name: "Bella",
+    breed: "Maltipoo",
+    gender: "Female",
+    age: "10 weeks",
+    color: "Apricot",
+    status: "Available",
+    image: "/images/puppies/bella.jpg",
+  },
+  {
+    id: "teddy",
+    name: "Teddy",
+    breed: "Toy Poodle",
+    gender: "Male",
+    age: "11 weeks",
+    color: "Cream",
+    status: "Available",
+    image: "/images/puppies/teddy.jpg",
+  },
+  {
+    id: "luna",
+    name: "Luna",
+    breed: "Yorkshire Terrier",
+    gender: "Female",
+    age: "9 weeks",
+    color: "Black & Tan",
+    status: "Available",
+    image: "/images/puppies/luna.jpg",
+  },
+];
