@@ -6,6 +6,11 @@ import AboutPreview from "../components/home/AboutPreview";
 import BreedingProgram from "../components/home/BreedingProgram";
 import AdoptionProcess from "../components/home/AdoptionProcess";
 import Gallery from "../components/home/Gallery";
+import Testimonials from "../components/home/Testimonials";
+import PuppyCarePreview from "../components/home/PuppyCarePreview";
+import FAQ from "../components/home/FAQ";
+import FinalCTA from "../components/home/FinalCTA";
+import Footer from "../components/layout/Footer";
 
 function Home() {
   return (
@@ -26,7 +31,12 @@ function Home() {
         <AdoptionProcess />
 
         <Gallery />
+        <Testimonials />
+        <PuppyCarePreview />
+        <FAQ />
+        <FinalCTA />
       </main>
+      <Footer />
     </>
   );
 }
